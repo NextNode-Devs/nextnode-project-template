@@ -19,7 +19,7 @@ jobs:
 
       - name: Node.js project
         if: hashFiles('package.json') != ''
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
           node-version: 22
       - name: Install, lint, test and build (Node.js)
