@@ -1,0 +1,8 @@
+# Keeps the CI actions up to date. When the project adds a package.json or a
+# pyproject.toml, add an "npm" or "pip" entry here too.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly

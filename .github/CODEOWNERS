@@ -1,0 +1,3 @@
+# NextNode replaces this line with the project's repository admin when it
+# creates the repository. Changes to workflows and CODEOWNERS need their review.
+/.github/ @nextnode-repository-admin
